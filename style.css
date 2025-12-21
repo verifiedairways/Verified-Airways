@@ -55,4 +55,9 @@ footer {
   color: white;
   text-align: center;
   padding: 15px;
+
+}
+.logo {
+  height: 45px;
+  width: auto;
 }

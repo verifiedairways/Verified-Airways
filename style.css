@@ -8,16 +8,16 @@ body {
 /* Header styling */
 header {
   }
-.logo {
-  height: 45px;
-  width: auto;
-}
   background: #c40000; /* Red background */
   color: white;        /* White text */
   padding: 15px 30px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+.logo {
+  height: 45px;
+  width: auto;
 }
 
 /* Navigation links */

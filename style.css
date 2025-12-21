@@ -7,6 +7,11 @@ body {
 
 /* Header styling */
 header {
+  }
+.logo {
+  height: 45px;
+  width: auto;
+}
   background: #c40000; /* Red background */
   color: white;        /* White text */
   padding: 15px 30px;
@@ -56,8 +61,6 @@ footer {
   text-align: center;
   padding: 15px;
 
-}
-.logo {
-  height: 45px;
-  width: auto;
-}
+
+
+
